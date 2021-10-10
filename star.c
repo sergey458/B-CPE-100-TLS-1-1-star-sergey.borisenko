@@ -143,7 +143,7 @@ void star(unsigned int size)
                             a2 = a2 + 1;
                             compteur1 = 1;
                             b2 = b2 - 1;
-			    compteur2 = 1;
+                            compteur2 = 1;
                             a3 = a2 - 2;
                             b3 = b2 + 2;
                         }
